@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\v\\v\\learn\\azure\\function_app\\Orch\\001_FuncApp\\OrchFuncApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1FDA2B4-7359-4CAA-8E16-408C78BA6C9C}|OrchFuncApp\\OrchFuncApp.csproj|c:\\v\\v\\learn\\azure\\function_app\\orch\\001_funcapp\\orchfuncapp\\orchfuncapp\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1FDA2B4-7359-4CAA-8E16-408C78BA6C9C}|OrchFuncApp\\OrchFuncApp.csproj|solutionrelative:orchfuncapp\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1FDA2B4-7359-4CAA-8E16-408C78BA6C9C}|OrchFuncApp\\OrchFuncApp.csproj|c:\\v\\v\\learn\\azure\\function_app\\orch\\001_funcapp\\orchfuncapp\\orchfuncapp\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1FDA2B4-7359-4CAA-8E16-408C78BA6C9C}|OrchFuncApp\\OrchFuncApp.csproj|solutionrelative:orchfuncapp\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "C:\\v\\v\\learn\\azure\\function_app\\Orch\\001_FuncApp\\OrchFuncApp\\OrchFuncApp\\local.settings.json",
+              "RelativeDocumentMoniker": "OrchFuncApp\\local.settings.json",
+              "ToolTip": "C:\\v\\v\\learn\\azure\\function_app\\Orch\\001_FuncApp\\OrchFuncApp\\OrchFuncApp\\local.settings.json",
+              "RelativeToolTip": "OrchFuncApp\\local.settings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-29T14:19:42.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "C:\\v\\v\\learn\\azure\\function_app\\Orch\\001_FuncApp\\OrchFuncApp\\OrchFuncApp\\Function1.cs",
+              "RelativeDocumentMoniker": "OrchFuncApp\\Function1.cs",
+              "ToolTip": "C:\\v\\v\\learn\\azure\\function_app\\Orch\\001_FuncApp\\OrchFuncApp\\OrchFuncApp\\Function1.cs",
+              "RelativeToolTip": "OrchFuncApp\\Function1.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAABAAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:18:40.222Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
