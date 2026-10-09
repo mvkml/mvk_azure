@@ -1,0 +1,14 @@
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\bin\Debug\net8.0\CAAzureTrigger.exe
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\bin\Debug\net8.0\CAAzureTrigger.deps.json
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\bin\Debug\net8.0\CAAzureTrigger.runtimeconfig.json
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\bin\Debug\net8.0\CAAzureTrigger.dll
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\bin\Debug\net8.0\CAAzureTrigger.pdb
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\obj\Debug\net8.0\CAAzureTrigger.GeneratedMSBuildEditorConfig.editorconfig
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\obj\Debug\net8.0\CAAzureTrigger.AssemblyInfoInputs.cache
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\obj\Debug\net8.0\CAAzureTrigger.AssemblyInfo.cs
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\obj\Debug\net8.0\CAAzureTrigger.csproj.CoreCompileInputs.cache
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\obj\Debug\net8.0\CAAzureTrigger.dll
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\obj\Debug\net8.0\refint\CAAzureTrigger.dll
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\obj\Debug\net8.0\CAAzureTrigger.pdb
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\obj\Debug\net8.0\CAAzureTrigger.genruntimeconfig.cache
+C:\v\v\learn\lv_python\git\mvk_azure\work\001CAAzureTrigger\CAAzureTrigger\CAAzureTrigger\obj\Debug\net8.0\ref\CAAzureTrigger.dll
